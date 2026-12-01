@@ -2,6 +2,8 @@
 
 Video relighting with joint RGB/shading diffusion, diffusion forcing, shared RoPE, and modality-conditioned adaLN. This source release retains the active Wan2.2-TI2V-5B training and inference implementation.
 
+[Project page](https://sagileo.github.io/JointLight/) · [Training dataset](https://huggingface.co/datasets/sagileo/JointLight-Dataset)
+
 Version 0.1.1 restores model/data source packages omitted from earlier commits.
 Use a fresh clone or pull this update before installing; see [release notes](CHANGELOG.md).
 
@@ -129,6 +131,14 @@ models/Wan-AI/Wan2.2-TI2V-5B/
 ```
 
 MoGe downloads `Ruicheng/moge-2-vitl-normal` on first use.
+
+## Training dataset
+
+The [JointLight training dataset](https://huggingface.co/datasets/sagileo/JointLight-Dataset)
+contains 68,096 synthetic RGB and ground-truth irradiance pairs, including
+36,032 with matched MoGe/Mitsuba irradiance cues. The release includes HDR
+environment maps and training metadata, packaged in 106 tar archives (about 501 GB).
+See the dataset card for download, checksum verification, and extraction instructions.
 
 ## Inference
 
